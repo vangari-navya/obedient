@@ -100,29 +100,6 @@ export default function Navbar({ activeScreen, setActiveScreen }) {
               padding: 0
             }}
           >
-            <div
-              className="nav-brand-logo-box"
-              style={{
-                width: '44px',
-                height: '44px',
-                borderRadius: '12px',
-                background: '#ffffff',
-                border: '1px solid #e2e8f0',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                padding: '4px',
-                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.06)',
-                overflow: 'hidden',
-                flexShrink: 0
-              }}
-            >
-              <img
-                src="/unik.png"
-                alt="Obedient School Logo"
-                style={{ width: '100%', height: '100%', objectFit: 'contain' }}
-              />
-            </div>
             <div>
               <div
                 className="nav-brand-title"
