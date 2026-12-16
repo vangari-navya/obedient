@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://www.obedientschool.in/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.obedientschool.in/school_classroom.jpg</image:loc>
+      <image:title>Obedient School Interactive Smart Classrooms</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.obedientschool.in/school_stem_lab.jpg</image:loc>
+      <image:title>Obedient School Hands-On STEM and Robotics Labs</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.obedientschool.in/school_library.jpg</image:loc>
+      <image:title>Obedient School Library and Reading Spaces</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.obedientschool.in/campus_facade.png</image:loc>
+      <image:title>Obedient School Campus Facade</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.obedientschool.in/campus_entrance.png</image:loc>
+      <image:title>Obedient School Main Entrance</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.obedientschool.in/shyamSir.jpeg</image:loc>
+      <image:title>Govindula Shyam Sunder - Founder and Chairman, Obedient School</image:title>
+    </image:image>
+  </url>
+</urlset>
+
