@@ -3,10 +3,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 
 const HERO_SLIDES = [
-
   {
     id: 'classroom',
     src: '/school_classroom.jpg',
+    mobileSrc: '/school_classroom_mobile.jpg',
     alt: 'Students actively learning with a teacher in a bright smart classroom',
     caption: 'Interactive Smart Classrooms',
     type: 'landscape',
@@ -14,6 +14,7 @@ const HERO_SLIDES = [
   {
     id: 'stem-lab',
     src: '/school_stem_lab.jpg',
+    mobileSrc: '/school_stem_lab_mobile.jpg',
     alt: 'Students collaborating with robotics kits and microscopes in the STEM lab',
     caption: 'Hands-On STEM & Robotics Labs',
     type: 'landscape',
@@ -21,6 +22,7 @@ const HERO_SLIDES = [
   {
     id: 'library',
     src: '/school_library.jpg',
+    mobileSrc: '/school_library_mobile.jpg',
     alt: 'Young learners reading together in a bright, welcoming school library',
     caption: 'Inspiring Library & Reading Spaces',
     type: 'landscape',
@@ -56,9 +58,10 @@ export default function HomeScreen() {
   }, []);
 
   useEffect(() => {
+    const isMobile = window.innerWidth <= 768;
     HERO_SLIDES.forEach((slide) => {
       const img = new Image();
-      img.src = slide.src;
+      img.src = isMobile && slide.mobileSrc ? slide.mobileSrc : slide.src;
     });
   }, []);
 
@@ -116,13 +119,18 @@ export default function HomeScreen() {
             transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
             className={`hero-slide-frame ${activeSlide.type === 'campus-split' ? 'is-campus-split' : ''}`}
           >
-            <img
-              src={activeSlide.src}
-              alt={activeSlide.alt}
-              className="hero-slide-img hero-slide-primary"
-              loading="eager"
-              decoding="async"
-            />
+            <picture style={{ width: '100%', height: '100%', display: 'block' }}>
+              {activeSlide.mobileSrc && (
+                <source media="(max-width: 768px)" srcSet={activeSlide.mobileSrc} />
+              )}
+              <img
+                src={activeSlide.src}
+                alt={activeSlide.alt}
+                className="hero-slide-img hero-slide-primary"
+                loading="eager"
+                decoding="async"
+              />
+            </picture>
             {activeSlide.secondarySrc && (
               <img
                 src={activeSlide.secondarySrc}
